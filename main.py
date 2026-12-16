@@ -27,10 +27,11 @@ Open to a 15-minute look on [day]? I'll show how it works for [Company] — and 
 
 [Your name]
 [Title], [Product]
+P.S. Wrong person? Who owns [pain point] at [Company]?
 
 FOLLOW-UP (3 days later):
 Subject: Re: [original subject]
-Hi [FirstName], floating this up in case it got buried. Prefer a 2-minute demo instead of a call? I can send it.
+Hi [FirstName], bumping this in case it got buried. Want the 2-minute demo instead of a call? I'll send it over.
 [Your name]
 """
 
