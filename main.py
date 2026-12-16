@@ -19,9 +19,9 @@ SUBJECT — pick one:
 
 Hi [FirstName],
 
-OPENER: Saw [specific trigger: launch / new hire / post] at [Company] — congrats. Teams at your stage usually say [pain point] costs [X hours / $Y] every week.
+OPENER: Saw [trigger: launch / new hire / post] at [Company] — congrats. At your stage, [pain point] usually costs [X hours / $Y] a week.
 
-[Product] helps [similar company] [concrete result, e.g. cut reporting from 4 hours to 20 minutes], without [usual hassle]. It plugs into [tool they already use], so nothing new to learn.
+[Product] helped [similar company] [result: e.g. cut reporting 4 hrs → 20 min], without [usual hassle]. It plugs into [tool they use], so no new workflow to learn.
 
 Open to a 15-minute look on [day]? I'll show how it works for [Company] — and if it isn't a fit, I'll say so.
 
